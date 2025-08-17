@@ -1,0 +1,26 @@
+{
+  "name": "opnetsv-starter-template",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "compile": "ts-node scripts/compile.ts",
+    "deploy": "ts-node scripts/deploy.ts",
+    "interact": "ts-node scripts/interact.ts",
+    "test": "mocha -r ts-node/register tests/unit/**/*.ts",
+    "test:integration": "mocha -r ts-node/register tests/integration/**/*.ts"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.11",
+    "@types/mocha": "^10.0.10",
+    "chai": "^5.1.1",
+    "mocha": "^10.7.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "scrypt-ts": "^1.9.0",
+    "@scrypt-inc/bsv": "^1.0.5"
+  }
+}
